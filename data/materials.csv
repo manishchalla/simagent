@@ -1,0 +1,5 @@
+material,E_GPa,yield_MPa,density_kg_m3,cost_per_kg_usd
+Steel,200,250,7850,1.20
+Aluminum,70,150,2700,2.80
+Titanium,110,800,4430,35.00
+Carbon Fiber,70,600,1600,85.00
